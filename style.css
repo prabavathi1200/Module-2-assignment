@@ -1,0 +1,17 @@
+/* styles.css — optional custom styling */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+}
+
+.card {
+  border-radius: 12px;
+}
+
+input:invalid {
+  /* leave default for accessibility; Bootstrap handles invalid styles via classes */
+}
+
+/* small responsive tweak */
+@media (max-width: 575px) {
+  .card-body { padding: 1rem; }
+}
